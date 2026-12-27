@@ -1,0 +1,44 @@
+# Dependencies & environments
+.venv/
+venv/
+myenv/
+env/
+node_modules/
+__pycache__/
+*.py[cod]
+
+# Build artifacts
+build/
+dist/
+*.spec
+*.exe
+*.dll
+*.pkl
+*.pt
+*.onnx
+
+# Runtime data & logs
+logs/
+data/
+*.log
+*.jsonl
+*.pid
+*.state
+*_state.json
+*.db
+*.sqlite
+
+# Secrets & local config (never commit)
+.env
+config.json
+*.pem
+*.crx
+*.key
+*token*
+*secret*
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+desktop.ini
