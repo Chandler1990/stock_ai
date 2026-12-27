@@ -10,7 +10,7 @@ class Config:
     PROCESSED_DATA = DATA_PATH / "processed"
     
     # Tushare配置
-    TUSHARE_TOKEN = os.getenv("TUSHARE_TOKEN", "1c1333497eab866b5c1324a89c0bc091ab5b3768e9dab7569c61c385")
+    TUSHARE_TOKEN = os.getenv("TUSHARE_TOKEN", "")
     
     # 模型配置
     MODEL_PARAMS = {
