@@ -17,3 +17,10 @@
 5. 上传 GitHub：`git push origin main`（首次若未配置远端：`git remote add origin https://github.com/Chandler1990/stock_ai.git`），有新标签时同时 `git push origin --tags`。
 
 **安全红线**：禁止把 NAS 密码、API Key、AccessKey、Token 等敏感信息写入任何被 Git 跟踪的文件；需配置时通过环境变量或 `.gitignore` 中的本地文件注入。
+
+---
+
+## 会话落盘记录（每轮任务完成后追加，只增不删）
+
+> 协议见 `C:/Users/Administrator/WorkBuddy/AGENTS.md`；新会话启动先读本文件与本区块，结束前按总纲模板追加一条记录。
+> 落盘命令：`python "C:/Users/Administrator/WorkBuddy/.agents-governance/land.py" --task "..." --outcome "..." --files "..." --todo "..."`
